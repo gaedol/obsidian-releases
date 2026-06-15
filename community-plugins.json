@@ -33423,5 +33423,12 @@
     "author": "ART de ONE",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Highlight text, build tables, and ask AI — all inside Obsidian.",
     "repo": "artdeone/art-de-one"
+  },
+  {
+    "id": "gtd-flow",
+    "name": "GTD Flow",
+    "author": "Marco Guidetti",
+    "description": "Structured GTD: sequential/parallel projects, defer dates, next actions, forecast and review.",
+    "repo": "gaedol/gtd-flow"
   }
 ]
